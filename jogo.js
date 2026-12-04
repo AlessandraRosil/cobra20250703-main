@@ -36,7 +36,7 @@ function jogar(){
 }
 
 const trilha = new Audio();
-trilha.src= "trilhaModificada.mp3";
+trilha.src= "trilhaModificada2.mp3";
 const comida = new Audio();
 comida.src= "comida.mp3";
 const gameover = new Audio();
